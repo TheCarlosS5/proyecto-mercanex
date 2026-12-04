@@ -4,11 +4,11 @@ Mercanex es una plataforma web para comprar y vender bienes y licencias digitale
 
 ## Integrantes
 
-- Camilo Andrés Tamayo Durán (`@copito111`)
-- Carlos Stiven Gutiérrez Ramírez (`@TheCarlosS5`)
-- Kevin Fernando Martínez Pérez (`@Fernando1658`)
-- Samuel Santiago Ramírez Fierro (`@Santiagopro23YT`)
-- Santiago Ortiz Claros (`@Ortiz-png`)
+- Camilo Andrés Tamayo Durán (`@copito111`) — Requisitos y coordinación Scrum
+- Carlos Stiven Gutiérrez Ramírez (`@TheCarlosS5`) — UI/UX y Frontend
+- Kevin Fernando Martínez Pérez (`@Fernando1658`) — Calidad y Seguridad
+- Samuel Santiago Ramírez Fierro (`@Santiagopro23YT`) — Backend y Base de Datos
+- Santiago Ortiz Claros (`@Ortiz-png`) — UML y DevOps
 
 ## Tecnologías
 
